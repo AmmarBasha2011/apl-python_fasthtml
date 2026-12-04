@@ -1,0 +1,20 @@
+{
+  "name": "python_fasthtml",
+  "package": "python-fasthtml",
+  "version": "1.0.0",
+  "title": "مكتبة python_fasthtml — مكتبة fasthtml للغة APL للغة APL",
+  "description": "مكتبة fasthtml للغة APL. كلمات عربية للغة APL تلف حزمة fasthtml.",
+  "entry": "python_fasthtml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-fasthtml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_fasthtml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_fasthtml"
+}
